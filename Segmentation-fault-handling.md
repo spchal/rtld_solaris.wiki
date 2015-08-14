@@ -9,11 +9,7 @@ void sighandler(int signum)
     signal(signum, SIG_DFL);
   // Enforcement code goes here ...
 }
-```
-
 // Insert this along with main section. 
-
- ```c
 signal(SIGSEGV, sighandler); 
 ```
 
