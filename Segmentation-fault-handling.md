@@ -13,6 +13,8 @@ void sighandler(int signum)
 
 // Insert this along with main section. 
 
- ```signal(SIGSEGV, sighandler); ```
+ ```c
+signal(SIGSEGV, sighandler); 
+```
 
 But it is highly recommended that such code snippet can lead to unexpected errors or faults in the working of the whole system. Also, there are chances that new attacks similar to Sigreturn oriented programming could be mounted as a new attack. Signals assume that they are the only instance of their implementation within a process. Thus audit library should avoid using such interfaces, as doing so can inadvertently alter the behavior of the application.
