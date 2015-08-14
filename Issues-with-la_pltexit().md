@@ -3,7 +3,8 @@ There are some limitations to the use of the `la_pltexit()` family. These limita
 
 Following are the set of symbols that are found dependent on the stack frame. The list is obtained from truss command source in Solaris.
 
-``static char *spec_sym[] = {
+```c
+static char *spec_sym[] = {
 	"__getcontext",
 	"_getcontext",
 	"_getsp",
@@ -22,6 +23,7 @@ Following are the set of symbols that are found dependent on the stack frame. Th
 	"sigsetjmp",
 	"vfork",
 	NULL
-};``
+};
+```
  
 Because of these limitations, `la_pltexit()` should be considered an experimental interface. When in doubt, avoid the use of the `la_pltexit()` routines.
