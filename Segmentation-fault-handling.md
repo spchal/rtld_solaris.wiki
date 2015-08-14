@@ -2,12 +2,14 @@ All the PLT/GOT call entries/exit are logged by the rtld auditor. However, not a
 
 The following code can be inserted into audit.c for handling segmentation fault. The enforcement code based on the security principle formulated by the security engineer has to be inserted in the place where "Enforcement code goes here ..." is mentioned. 
 
-```void sighandler(int signum)
+```c
+void sighandler(int signum)
 {
     printf("Process %d got signal %d\n", getpid(), signum);
     signal(signum, SIG_DFL);
   // Enforcement code goes here ...
-}```
+}
+```
 
 // Insert this along with main section. 
 
