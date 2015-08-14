@@ -1,6 +1,6 @@
 Following are the functions from the rtld_audit library that are used in this tool. The usage of the function is mentioned from : http://docs.oracle.com/cd/E19683-01/817-1983/6mhm6r4ff/index.html. 
 
-`la_version()`:
+###`la_version()`:
 This routine provides the initial handshake between the runtime linker and the audit library. This interface must be provided for the audit library to be loaded.
 
 `la_objopen()`:
